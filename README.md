@@ -6,9 +6,8 @@ The belts used can either be printed although i highly recommend using the real 
 
 
 
-
-
-https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html?srsltid=AY6E961cvHLDaZSpn_J4O-mTQlivzmjkY18VcPx_l_JqLMPCnXv-bUh1
+print total
+<img width="337" height="487" alt="image" src="https://github.com/user-attachments/assets/885e5b17-de37-46bd-b77f-3e8332ee4963" />
 
 
 
