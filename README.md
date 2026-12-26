@@ -1,4 +1,10 @@
-Here is my 3d printed Smart solar panel<img width="658" height="577" alt="Screenshot 2026-12-26 230618" src="https://github.com/user-attachments/assets/1bcfa688-36c3-4706-ada2-cfabafd21f8b" />
+Here is my 3d printed Smart solar panel 
+
+<img width="658" height="577" alt="Screenshot 2026-12-26 230618" src="https://github.com/user-attachments/assets/1bcfa688-36c3-4706-ada2-cfabafd21f8b" />
+<img width="859" height="744" alt="image" src="https://github.com/user-attachments/assets/5140befe-fa40-48b2-b9ac-6e4d61819904" />
+<img width="822" height="718" alt="image" src="https://github.com/user-attachments/assets/5b52c44f-9bca-4246-ab02-1629d422c207" />
+
+
 It utilizes a 50cm x 50cm solarpanel and BPW34 light sensors to detect which direction the sun is heading,
 and uses two 42-34 nema stepper motors to control both axes each one runn a balt to control said axis.
 The belts used can either be printed although i highly recommend using the real ones (check  BOM)
@@ -6,9 +12,8 @@ The belts used can either be printed although i highly recommend using the real 
 
 
 
-
-
-https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html?srsltid=AY6E961cvHLDaZSpn_J4O-mTQlivzmjkY18VcPx_l_JqLMPCnXv-bUh1
+print total
+<img width="337" height="487" alt="image" src="https://github.com/user-attachments/assets/885e5b17-de37-46bd-b77f-3e8332ee4963" />
 
 
 
