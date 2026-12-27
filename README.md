@@ -1,22 +1,22 @@
 Here is my 3d printed Smart solar panel 
-
+ 
 <img width="658" height="577" alt="Screenshot 2026-12-26 230618" src="https://github.com/user-attachments/assets/1bcfa688-36c3-4706-ada2-cfabafd21f8b" />
 <img width="859" height="744" alt="image" src="https://github.com/user-attachments/assets/5140befe-fa40-48b2-b9ac-6e4d61819904" />
 <img width="822" height="718" alt="image" src="https://github.com/user-attachments/assets/5b52c44f-9bca-4246-ab02-1629d422c207" />
-
-
+ 
+ 
 It utilizes a 50cm x 50cm solarpanel and BPW34 light sensors to detect which direction the sun is heading,
 and uses two 42-34 nema stepper motors to control both axes each one runn a balt to control said axis.
 The belts used can either be printed although i highly recommend using the real ones (check  BOM)
-
-
-
-
+ 
+ 
+ 
+ 
 print total
 <img width="337" height="487" alt="image" src="https://github.com/user-attachments/assets/885e5b17-de37-46bd-b77f-3e8332ee4963" />
-
-
-
+ 
+ 
+ 
 | Qty | Component | Specifications / Part No. | Role / Notes | Est. Unit Price | Est. Subtotal | Source |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
 | **1** | **500x500mm solar panel** | 500x500 40w 12v | capture energy | ~€69.00 – €84.18 | **~€69.00 – €84.18** | [Mr.watt](https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html?srsltid=AY6E961cvHLDaZSpn_J4O-mTQlivzmjkY18VcPx_l_JqLMPCnXv-bUh1) |
@@ -24,5 +24,15 @@ print total
 | **1** | **T5 Polyurethane Timing Belt** | `T5-340-10` — 340 mm (L) × 10 mm (W), 5 mm pitch | Axis 1 drive belt | £4.63 (~€5.55) *(inc. UK VAT)* | **~€5.55** | [Bolton Engineering Products](https://bepltd.com/products/t5-340-10-t5-polyurethane-timing-belt-340mm-long-x-10mm-wide) |
 | **1** | **Transflat Endless Flat Belt** | `H0720X15` (`HEVA720X15`) — 720 mm (L) × 15 mm (W) × 1 mm (T) | Axis 2 drive belt | £31.59 (~€37.75) *(ex. VAT)* | **~€37.75** | [Ashley Bearings](https://www.ashleybearings.co.uk/h0720x15-flat-belt-720mm-long-x-15mm-wide-x-1mm-thick) |
 | **4** | **Silicon PIN Photodiode** | `BPW34` (Vishay) | Optical sensing / positioning | ~€1.26 – €1.36 | **~€5.04 – €5.44** | [DigiKey France](https://www.digikey.fr/fr/products/detail/vishay-semiconductor-opto-division/BPW34/1681149) / [RS France](https://fr.rs-online.com/web/p/photodiodes/6997616) |
-| **1** | **3D Printed Main Body** | PLA — 1,910 g filament (~2 × 1 kg spools, 2d 9h 43m print time) | Structural frame & housing | ~€16.99 – €20.90 / kg | **~€32.45 – €39.90** *(material)* | [Bambu Lab EU Store](https://eu.store.bambulab.com/products/pla-basic-filament) |
-| | | | | **Estimated Total:** | **~€100.80 – €118.65** | *(Excl. shipping, import VAT/duties, & electricity)* |
+| **1** | **3D Printed Main Body** | PLA — 1,910 g filament (~2 × 1 kg spools, 2d 9h 43m print time) | Structural frame & housing | ~€16.99 – €20.90 / kg | **~€32.45 – €39.90 *(material)*** | [Bambu Lab EU Store](https://eu.store.bambulab.com/products/pla-basic-filament) |
+| **1** | **ESP32 Module** | `ESP32-S3-WROOM-1` | Control + WiFi | ~€4 – €6 | **~€4 – €6** | Estimate, not checked |
+| **2** | **Stepper Driver** | `TMC2209` module | Drives the motors | ~€4 – €8 | **~€8 – €16** | Estimate, not checked |
+| **1** | **Custom PCB** | Small batch | Main board | ~€5 – €20 | **~€5 – €20** | Estimate, not checked |
+| **1 set** | **Electronic Parts** | Passives, connectors, regulator, USB-C | PCB components | ~€10 – €15 | **~€10 – €15** | Estimate, not checked |
+| **1** | **Buck Converter** | 12 V to 5 V | Board power | ~€2 – €5 | **~€2 – €5** | Estimate, not checked |
+| **1** | **LiFePO4 Battery** | 12.8 V, ~6 Ah, with protection | Energy storage | ~€30 – €45 | **~€30 – €45** | Estimate, not checked |
+| **1** | **Solar Charge Controller** | LiFePO4 compatible | Charges the battery | ~€15 – €40 | **~€15 – €40** | Estimate, not checked |
+| **2** | **Home Switches** | Microswitch or Hall sensor | Axis zero position | ~€0.50 – €1.50 | **~€1 – €3** | Estimate, not checked |
+| **1 set** | **Fuses & Holders** | Battery and board input | Protection | ~€3 – €5 | **~€3 – €5** | Estimate, not checked |
+| | | | | **Estimated Total:** | **~€248 – €358** | *(Excl. shipping, import VAT/duties, & electricity)* |
+ 
