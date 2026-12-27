@@ -25,14 +25,12 @@ print total
 | **1** | **Transflat Endless Flat Belt** | `H0720X15` (`HEVA720X15`) — 720 mm (L) × 15 mm (W) × 1 mm (T) | Axis 2 drive belt | £31.59 (~€37.75) *(ex. VAT)* | **~€37.75** | [Ashley Bearings](https://www.ashleybearings.co.uk/h0720x15-flat-belt-720mm-long-x-15mm-wide-x-1mm-thick) |
 | **4** | **Silicon PIN Photodiode** | `BPW34` (Vishay) | Optical sensing / positioning | €1.40 *(inc. VAT)* | **€5.62** | [DigiKey France](https://www.digikey.fr/fr/products/detail/vishay-semiconductor-opto-division/BPW34/1681149) / [RS France](https://fr.rs-online.com/web/p/photodiodes/6997616) |
 | **1** | **3D Printed Main Body** | PLA — 1,910 g filament (~2 × 1 kg spools, 2d 9h 43m print time) | Structural frame & housing | ~€16.99 – €20.90 / kg | **~€32.45 – €39.90 *(material)*** | [Bambu Lab EU Store](https://eu.store.bambulab.com/products/pla-basic-filament) |
-| **1** | **ESP32 Module** | `ESP32-S3-WROOM-1-N8` | Control + WiFi | €5.59 *(inc. VAT)* | **€5.59** | [DigiKey](https://www.digikey.at/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N8/15202950) |
-| **2** | **Stepper Driver** | `TMC2209 SILENTSTEPSTICK` | Drives the motors | €16.45 *(inc. 20% VAT)* | **€32.90** | [DigiKey](https://www.digikey.de/en/products/detail/trinamic-motion-control-gmbh/TMC2209-SILENTSTEPSTICK/1460-1395-ND/10232488) |
-| **1** | **Custom PCB** | Small batch | Main board | ~€5 – €20 | **~€5 – €20** | Estimate, not checked |
-| **1 set** | **Electronic Parts** | Passives, connectors, regulator, USB-C | PCB components | ~€10 – €15 | **~€10 – €15** | Estimate, not checked |
-| **1** | **Buck Converter** | Pololu `D24V10F5` (#2831), 5 V 1 A | Board power | ~€14 *(from $13.95 + VAT)* | **~€14** | [DigiKey](https://www.digikey.com/en/products/detail/pololu-corporation/2831/10451162) |
+| **5** | **Custom PCB** | 35 × 100 mm, 4 layers, lead-free HASL | Main board (order of 5) | ~€6.50 | **~€32.50** | JLCPCB quote ($34.80) |
+| **5** | **PCB Assembly + Parts** | Standard PCBA: `ESP32-S3-WROOM-1-N8`, `AP63203WU` buck, USB-C, connectors, passives | Fitted to the 5 boards | ~€17.41 | **~€87.05** | JLCPCB quote ($93.20) |
+| **2** | **Stepper Driver** | `BIGTREETECH TMC2209 V1.3` | Drives the motors | €6.99 *(inc. 19% VAT)* | **€13.98** | [comprise.de](https://www.comprise.de/en/stepper-motor-driver-tmc2209-v1-3_36312_9389) |
 | **1** | **LiFePO4 Battery** | 12.8 V, ~6 Ah, with protection | Energy storage | ~€30 – €45 | **~€30 – €45** | Estimate, not checked |
 | **1** | **Solar Charge Controller** | LiFePO4 compatible | Charges the battery | ~€15 – €40 | **~€15 – €40** | Estimate, not checked |
 | **2** | **Home Switches** | Microswitch or Hall sensor | Axis zero position | ~€0.50 – €1.50 | **~€1 – €3** | Estimate, not checked |
 | **1 set** | **Fuses & Holders** | Battery and board input | Protection | ~€3 – €5 | **~€3 – €5** | Estimate, not checked |
-| | | | | **Estimated Total:** | **~€287 – €383** | *(Excl. shipping, import VAT/duties, & electricity)* |
+| | | | | **Estimated Total:** | **~€353 – €430** | *(Excl. shipping, import VAT/duties, & electricity)* |
  
