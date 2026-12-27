@@ -14,6 +14,8 @@ The belts used can either be printed although i highly recommend using the real 
  expensive with 5 boards with all assembled components costing 134 eur but is more tolerable than spending 8+hours soldering everything by hand.
  the PCB has 44 footprints.
  The board uses a ESP 32 as main controller and two stepper drivers to control the axes also has a 6 pin input for all of the light sensors.
+
+ i could not find the fuse part on jlcpcb so you have to solder it by hand.
  
  <img width="386" height="614" alt="image" src="https://github.com/user-attachments/assets/293e786c-a531-434e-9c8c-73f905b5e2e6" />
 
