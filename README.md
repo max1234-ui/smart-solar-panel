@@ -15,14 +15,19 @@ The belts used can either be printed although i highly recommend using the real 
  the PCB has 44 footprints.
  The board uses a ESP 32 as main controller and two stepper drivers to control the axes also has a 6 pin input for all of the light sensors.
  
+ <img width="386" height="614" alt="image" src="https://github.com/user-attachments/assets/293e786c-a531-434e-9c8c-73f905b5e2e6" />
+
  Here is the pain i went through to make this board:
+ 
  <img width="364" height="860" alt="Screenshot 2026-12-27 173851" src="https://github.com/user-attachments/assets/6f1b97f5-742d-4ac0-ac6f-9e898fea5eaa" />
  <img width="1116" height="757" alt="image" src="https://github.com/user-attachments/assets/b9912f4c-4d3d-4d06-9533-6dd8a6ccac94" />
 
 
 
+ Use the 3mf to print the required parts:
  
  print total
+ 
 <img width="337" height="487" alt="image" src="https://github.com/user-attachments/assets/885e5b17-de37-46bd-b77f-3e8332ee4963" />
  
  
