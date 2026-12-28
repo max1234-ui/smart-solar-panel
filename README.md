@@ -14,6 +14,8 @@ The belts used can either be printed although i highly recommend using the real 
  expensive with 5 boards with all assembled components costing 134 eur but is more tolerable than spending 8+hours soldering everything by hand.
  the PCB has 44 footprints.
  The board uses a ESP 32 as main controller and two stepper drivers to control the axes also has a 6 pin input for all of the light sensors.
+
+ i could not find the fuse part on jlcpcb so you have to solder it by hand.
  
  <img width="386" height="614" alt="image" src="https://github.com/user-attachments/assets/293e786c-a531-434e-9c8c-73f905b5e2e6" />
 
@@ -48,4 +50,6 @@ The belts used can either be printed although i highly recommend using the real 
 | **2** | **Home Switches** | Omron `SS-5GL` SPDT Hinge Lever Microswitch | €2.30 *(€1.92 HT)* | **€4.61** | [DigiKey France](https://www.digikey.fr/fr/products/detail/aratas-formerly-omron-components/SS-5GL/272367) |
 | **2** | **Fuses & In-Line Holders** | 2× Littelfuse `0287005.PXCN` (5 A ATO blade) + 2× `FHAC0001ZXJG` in-line holders | €0.47 fuse + €6.20 holder *(TTC)* | **€13.34** | [DigiKey Fuse](https://www.digikey.fr/en/products/detail/littelfuse-inc/0287005-PXCN/2519811) / [DigiKey Holder](https://www.digikey.fr/en/products/detail/littelfuse-inc/0287005-PXCN/2519811) |
 | | | | **Estimated Total (TTC):** | **~€357 – €411** | *(Excl. shipping & electricity)* |
- 
+
+
+ NO AI WAS USED FOR THE MODELING OF THE 3D model just some claude to help me decide parts for PCB but that's as far as it got used
