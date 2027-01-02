@@ -1,5 +1,5 @@
 Qty,Component,Part / Spec,Unit price EUR (TTC),Subtotal low EUR,Subtotal high EUR,Source,Link,Alternative,Alternative source,Alternative link
-1,500x500 mm solar panel,40 W 12 V polycrystalline,69.00 - 84.18,69.00,84.18,Mr.watt,https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html?srsltid=AY6E961cvHLDaZSpn_J4O-mTQlivzmjkY18VcPx_l_JqLMPCnXv-bUh1,,,
+1,500x500 mm solar panel,40 W 12 V polycrystalline,69.00 - 84.18,69.00,84.18,Mr.watt,https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html,,,
 2,NEMA 17 stepper motor,"DFRobot FIT0278 (42x42x34 mm, 1.8 deg)",9.04,18.08,18.08,DigiKey France,https://www.digikey.fr/fr/products/detail/dfrobot/FIT0278/6588458,"17HS15-0404S (40 Ncm, 0.4 A), 19.90 each",GoTronic,https://www.gotronic.fr/art-moteur-17hs15-0404s-18354.htm
 1,T5 timing belt,"Megadyne T5-340-10K (340x10 mm, 5 mm pitch)",8.44,8.44,8.44,123Courroies,https://www.123courroies.com/112-courroie-dentee-t5-pas-5mm?p=4,Optibelt 10 T5/340,RS France,https://fr.rs-online.com/web/p/courroies-synchrones/2170003
 1,Endless flat belt,Megadyne Megaflat T150-720-15 (720x15x0.9 mm),15.80,15.80,15.80,123Courroies,https://www.123courroies.com/140-courroie-plate-megaflat,,,
