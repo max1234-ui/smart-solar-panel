@@ -1,0 +1,15 @@
+﻿Qty,Component,Part / Spec,Unit price EUR (TTC),Subtotal low EUR,Subtotal high EUR,Alternative,Source,Link
+1,500x500 mm solar panel,40 W 12 V polycrystalline,69.00 - 84.18,69.00,84.18,,Mr.watt,https://www.mrwatt.eu/fr/magasin/composants-photovoltaiques/panneaux-photovoltaiques/panneau-photovoltaique-40-watts-poly-carre-50x50cm.html
+2,NEMA 17 stepper motor,"DFRobot FIT0278 (42x42x34 mm, 1.8 deg)",9.04,18.08,18.08,"17HS15-0404S (40 Ncm, 0.4 A), 19.90 each, GoTronic https://www.gotronic.fr/art-moteur-17hs15-0404s-18354.htm",DigiKey France,https://www.digikey.fr/fr/products/detail/dfrobot/FIT0278/6588458
+1,T5 timing belt,"Megadyne T5-340-10K (340x10 mm, 5 mm pitch)",8.44,8.44,8.44,"Optibelt 10 T5/340, RS France https://fr.rs-online.com/web/p/courroies-synchrones/2170003",123Courroies,https://www.123courroies.com/112-courroie-dentee-t5-pas-5mm?p=4
+1,Endless flat belt,Megadyne Megaflat T150-720-15 (720x15x0.9 mm),15.80,15.80,15.80,,123Courroies,https://www.123courroies.com/140-courroie-plate-megaflat
+4,Silicon PIN photodiode,Vishay BPW34,1.51,6.05,6.05,"ams OSRAM BPW 34, 1.48 each, Mouser https://www.mouser.fr/fr/ProductDetail/ams-OSRAM/BPW-34?qs=K5ta8V%252BWhtZ%2FcFen%252BfhBKQ%3D%3D",DigiKey France,https://www.digikey.fr/fr/products/detail/vishay-semiconductor-opto-division/BPW34/1681149
+1,3D printed main body,"Bambu PLA Basic, 1910 g (about 2 spools)",16.99 - 20.90 per kg,32.45,39.90,,Bambu Lab EU Store,https://eu.store.bambulab.com/products/pla-basic-filament
+5,Custom PCB,"35x100 mm, 4-layer, lead-free HASL",6.50,32.50,32.50,,JLCPCB quote ($34.80),
+5,PCB assembly + parts,"ESP32-S3-WROOM-1-N8, AP63203WU, USB-C, passives",17.41,87.05,87.05,,JLCPCB quote ($93.20),
+2,Stepper driver,Adafruit 6121 (TMC2209 breakout),9.86,19.73,19.73,"BIGTREETECH TMC2209 V1.3, 6.99 each, comprise.de https://www.comprise.de/en/stepper-motor-driver-tmc2209-v1-3_36312_9389",DigiKey France,https://www.digikey.fr/fr/products/detail/adafruit-industries-llc/6121/25981358
+1,LiFePO4 battery,12.8 V 6-7 Ah with BMS,32.00 - 42.00,32.00,42.00,"Industrial reference: RS PRO 0183347, 200.94 HT",RS France (industrial ref),https://fr.rs-online.com/web/p/blocs-batteries-rechargeables/0183347
+1,Solar charge controller,12 V 10 A PWM/MPPT with LiFePO4 profile,18.00 - 35.00,18.00,35.00,,Standard EU retail range,
+2,Home switch,Omron SS-5GL SPDT hinge lever microswitch,2.30,4.61,4.61,,DigiKey France,https://www.digikey.fr/fr/products/detail/aratas-formerly-omron-components/SS-5GL/272367
+2,Fuse + in-line holder,Littelfuse 0287005.PXCN (5 A ATO) + FHAC0001ZXJG,6.67,13.34,13.34,,DigiKey (fuse link; holder link missing),https://www.digikey.fr/en/products/detail/littelfuse-inc/0287005-PXCN/2519811
+,Estimated total,Excl. shipping and electricity,,357.05,406.68,,,
